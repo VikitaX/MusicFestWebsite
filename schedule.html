@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Title-->
+    <title>Schedule</title>
+
+    <!-- Google Font -->
+    <!-- Cinzel Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap"
+      rel="stylesheet" />
+
+    <!-- Playfair Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap"
+      rel="stylesheet" />
+
+    <!-- OpenSans Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans+Condensed:wght@300;700&display=swap"
+      rel="stylesheet" />
+
+    <!-- DM Sans Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&display=swap"
+      rel="stylesheet" />
+
+    <!-- Texturina Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Texturina:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet" />
+
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Icon Stylesheet -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+    <!-- NavBar -->
+    <div class="navbar">
+      <!-- Left Side of the NavBar - LOGO -->
+      <div class="navbar-left">
+        <img
+          src="StarWaveLogo.png"
+          alt="Star Wave Festival Logo"
+          class="logo" />
+      </div>
+
+      <!-- Middle of the NavBar - LINKS -->
+      <!-- NavBar Links to different pages -->
+      <div class="navbar-link">
+        <a href="index.html">HOME</a>
+        <a href="lineup.html">LINE UP</a>
+        <a href="tickets.html">TICKET</a>
+        <a href="schedule.html">SCHEDULE</a>
+      </div>
+
+      <!-- Right Side of the NavBar - ICONS -->
+      <!-- Social Media Icons -->
+      <div class="navbar-media">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-square-facebook"></i>
+        <i class="fa-brands fa-tiktok"></i>
+      </div>
+    </div>
+
+    <!-- Introduction to Star Wave -->
+    <section id="festive-name">
+      <h2>Performance</h2>
+      <div class="divider"></div>
+      <p>
+        <strong>»</strong> View Table below to see the times/dates of the
+        festival <strong>«</strong>
+      </p>
+    </section>
+
+    <!-- Buttons: Days and Both Days -->
+    <div class="day_buttons">
+      <button class="day_button active" table="all">All Days</button>
+      <button class="day_button" table="day1">Day 1</button>
+      <button class="day_button" table="day2">Day 2</button>
+    </div>
+
+    <!-- Buttons: Stage Filter -->
+    <div class="stage_buttons">
+      <!-- Display all Stage (no filter) -->
+      <button class="stage_button active_stage" data-stage="all">
+        All Stages
+      </button>
+      <!-- Filter depending on button pressed -->
+      <button class="stage_button" data-stage="Star Stage">Star Stage</button>
+      <button class="stage_button" data-stage="Lunar Lounge">
+        Lunar Lounge
+      </button>
+      <button class="stage_button" data-stage="Wave Dome">Wave Dome</button>
+    </div>
+
+    <!-- DAY 1 Table -->
+    <table class="schedule_table" id="day1">
+      <thead>
+        <tr>
+          <!-- Table Headings -->
+          <th>Time</th>
+          <th>Artist</th>
+          <th>Stage</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <!-- Artist 1 - Table Data -->
+          <td>18:00 - 19:00</td>
+          <!-- Links to lineup.html page-->
+          <td><a href="lineup.html">Seventeen</a></td>
+          <td>Star Stage</td>
+        </tr>
+        <tr>
+          <!-- Artist 2 - Table Data -->
+          <td>19:30 - 20:30</td>
+          <td><a href="lineup.html">TXT</a></td>
+          <td>Wave Dome</td>
+        </tr>
+        <tr>
+          <!-- Artist 3 - Table Data -->
+          <td>21:00 - 22:00</td>
+          <td><a href="lineup.html">IU</a></td>
+          <td>Lunar Lounge</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- DAY 2 Table -->
+    <table class="schedule_table hidden" id="day2">
+      <thead>
+        <tr>
+          <!-- Headings -->
+          <th>Time</th>
+          <th>Artist</th>
+          <th>Stage</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <!-- Artist 1 - Table Data -->
+          <td>18:00 - 19:00</td>
+          <td><a href="lineup.html">Ateez</a></td>
+          <td>Star Stage</td>
+        </tr>
+        <tr>
+          <!-- Artist 2 - Table Data -->
+          <td>19:30 - 20:30</td>
+          <td><a href="lineup.html">Le Sserafilm</a></td>
+          <td>Lunar Lounge</td>
+        </tr>
+        <tr>
+          <!-- Artist 3 - Table Data -->
+          <td>21:00 - 22:00</td>
+          <td><a href="lineup.html">Taemin</a></td>
+          <td>Wave Dome</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Description of each Stage -->
+    <section id="stage_info">
+      <!-- Heading -->
+      <h2 class="stage_title">Stage Information</h2>
+      <p class="divider_2">❯❯❯❯─────────────❮❮❮❮</p>
+      <div class="stage_cards">
+        <!-- Card 1: STAR STAGE -->
+        <div class="stage_card">
+          <!-- Heading -->
+          <h3>Star Stage</h3>
+          <!-- Genre -->
+          <p class="stage_genre">
+            <strong>Genre:</strong> Headliners, K-Pop Groups, High-Energy
+            Performances
+          </p>
+          <!-- Information -->
+          <p>
+            The Star Stage is the main centrepiece of the festival, built for
+            the biggest artists and the loudest crowds. Featuring a massive LED
+            backdrop, advanced lighting rig, pyrotechnics, and extended runways.
+          </p>
+          <!-- Location/Capacity Info -->
+          <p><strong>Capacity:</strong> 20,000</p>
+          <p><strong>Location:</strong> Hyde Park – Central Field Area</p>
+        </div>
+
+        <!-- LUNAR LOUNGE -->
+        <div class="stage_card">
+          <!-- Heading -->
+          <h3>Lunar Lounge</h3>
+          <!-- Genre -->
+          <p class="stage_genre">
+            <strong>Genre:</strong> Soft Pop, R&B, Intimate Performances
+          </p>
+          <!-- Information -->
+          <p>
+            Lunar Lounge is a relaxed, atmospheric stage glowing with moonlit
+            décor. Ideal for vocalists, solo artists, and emotional evening sets
+            with a cozy viewing experience.
+          </p>
+          <!-- Location/Capacity Info -->
+          <p><strong>Capacity:</strong> 6,000</p>
+          <p>
+            <strong>Location:</strong> Hyde Park – East Meadow near the
+            Serpentine
+          </p>
+        </div>
+
+        <!-- WAVE DOME -->
+        <div class="stage_card">
+          <!-- Heading -->
+          <h3>Wave Dome</h3>
+          <!-- Genre -->
+          <p class="stage_genre">
+            <strong>Genre:</strong> EDM, DJs, Dance Crews
+          </p>
+          <!-- Information -->
+          <p>
+            Wave Dome is a high-energy indoor dome with bass-heavy sound, LED
+            walls, lasers, and fog bursts. Perfect for EDM sets and late-night
+            performances.
+          </p>
+          <!-- Location/Capacity Info -->
+          <p><strong>Capacity:</strong> 8,500</p>
+          <p>
+            <strong>Location:</strong> Hyde Park – South Riverside Path toward
+            Knightsbridge
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JavaScript  -->
+    <script>
+      const buttons = document.querySelectorAll(".day_button"); // Constant Variable - gets button pressed
+      const tables = document.querySelectorAll(".schedule_table"); // Constant Variable - gets table
+      const stageButtons = document.querySelectorAll(".stage_button"); // Constant Variable - gets button stage button
+
+      // On Page Load - Show Both Days
+      window.addEventListener("DOMContentLoaded", () => {
+        // Remove active from all day buttons
+        buttons.forEach((button) => button.classList.remove("active"));
+
+        // Add active to "All Days" button
+        const all_Button = document.querySelector('.day_button[table="all"]');
+        if (all_Button) all_Button.classList.add("active");
+
+        // Show BOTH day tables
+        tables.forEach((table) => table.classList.remove("hidden"));
+      });
+
+      // Filter by Day
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          // remove active from all buttons
+          buttons.forEach((button) => button.classList.remove("active"));
+
+          // add active to clicked button
+          button.classList.add("active");
+
+          const selected = button.getAttribute("table"); // Gets selected table
+
+          // if it's all AND same data type
+          if (selected === "all") {
+            tables.forEach((table) => table.classList.remove("hidden"));
+          } else {
+            //Fliters table
+            tables.forEach((table) => table.classList.add("hidden"));
+            document.getElementById(selected).classList.remove("hidden");
+          }
+        });
+      });
+
+      // Filter by Stage
+      stageButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          // Loop - for each button pressed
+          stageButtons.forEach(
+            (button) => button.classList.remove("active_stage") // Removes Active state
+          );
+          button.classList.add("active_stage"); // Changes to Active state
+
+          const selectedStage = button.dataset.stage; // Gets selected stage
+
+          // Select all table rows
+          document
+            .querySelectorAll(".schedule_table tbody tr")
+            .forEach((row) => {
+              // finds the stage name - that matches the button pressed
+              const stageCell = row.children[2].textContent.trim();
+              row.style.display =
+                selectedStage === "all" || stageCell === selectedStage // Shows all or filters
+                  ? ""
+                  : "none";
+            });
+        });
+      });
+    </script>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 Star Wave Festival. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>

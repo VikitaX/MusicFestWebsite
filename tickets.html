@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Title-->
+    <title>Tickets</title>
+
+    <!-- Google Font -->
+    <!-- Cinzel Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap"
+      rel="stylesheet" />
+
+    <!-- Playfair Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap"
+      rel="stylesheet" />
+
+    <!-- OpenSans Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans+Condensed:wght@300;700&display=swap"
+      rel="stylesheet" />
+
+    <!-- DM Sans Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&display=swap"
+      rel="stylesheet" />
+
+    <!-- Texturina Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Texturina:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet" />
+
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Icon Stylesheet -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+    <!-- Terms and Condition PopUP -->
+    <div id="content_bg" class="content_bg">
+      <div class="terms_condition_content">
+        <!-- x mark (close popup) -->
+        <span class="close">&times;</span>
+        <!-- Header -->
+        <h2>Terms & Conditions</h2>
+        <p class="divider_2">❯❯❯❯─────────────❮❮❮❮</p>
+        <!-- Information -->
+        <p>
+          • All tickets are non-refundable.<br />
+          • You must bring a valid ID to enter.<br />
+          • Re-entry is not permitted.<br />
+          • Follow staff instructions at all times.<br />
+          • Star Wave Festival is not responsible for lost items.<br />
+          • By purchasing a ticket, you agree to all festival rules.
+        </p>
+      </div>
+    </div>
+
+    <!-- NavBar -->
+    <div class="navbar">
+      <!-- Left Side of the NavBar - LOGO -->
+      <div class="navbar-left">
+        <img
+          src="StarWaveLogo.png"
+          alt="Star Wave Festival Logo"
+          class="logo" />
+      </div>
+
+      <!-- Middle of the NavBar - LINKS -->
+      <!-- NavBar Links to different pages -->
+      <div class="navbar-link">
+        <a href="index.html">HOME</a>
+        <a href="lineup.html">LINE UP</a>
+        <a href="tickets.html">TICKET</a>
+        <a href="schedule.html">SCHEDULE</a>
+      </div>
+
+      <!-- Right Side of the NavBar - ICONS -->
+      <!-- Social Media Icons -->
+      <div class="navbar-media">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-square-facebook"></i>
+        <i class="fa-brands fa-tiktok"></i>
+      </div>
+    </div>
+
+    <!-- Introduction to Star Wave -->
+    <section id="festive-name">
+      <!-- Heading -->
+      <h2>Purchase Your Ticket</h2>
+      <!-- Divider -->
+      <div class="divider"></div>
+      <!-- Subheading -->
+      <p><strong>»</strong> Complete the form below. <strong>«</strong></p>
+    </section>
+
+    <!-- Ticket Form -->
+    <section id="ticket_form">
+      <p class="divider_2">❯❯❯❯─────────────❮❮❮❮</p>
+      <form action="#" method="post">
+        <!-- Full Name -->
+        <label for="full_name">Full Name:</label>
+        <input type="text" id="full_name" name="full_name" />
+
+        <!-- Email Address -->
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" />
+
+        <!-- Phone Number -->
+        <label for="phone_num">Phone Number:</label>
+        <input type="tel" id="phone_num" name="phone_num" />
+
+        <!-- Number of Tickets -->
+        <label for="num_tickets">Quantity:</label>
+        <input type="number" id="num_tickets" name="num_tickets" />
+
+        <!-- Ticket Type -->
+        <label for="ticket_type">Ticket Type:</label>
+        <select id="ticket_type" name="ticket_type">
+          <!-- Ticket Type Options -->
+          <option value="">--Please choose an option--</option>
+          <option value="general-admission">General Admission - £50</option>
+          <option value="vip">VIP - £100</option>
+          <option value="Premium">Premium - £250</option>
+        </select>
+
+        <!-- Payment Method -->
+        <label for="pay_method">Payment Method:</label>
+        <select id="pay_method" name="pay_method">
+          <!-- Payment Method Options -->
+          <option value="">--Please choose an option--</option>
+          <option value="general-admission">Credit Card</option>
+          <option value="vip">Debit Card</option>
+          <option value="Premium">PayPal</option>
+        </select>
+
+        <!-- Special Requirements -->
+        <label for="special_req">Special Requirements:</label>
+        <!-- Optional: textarea -->
+        <textarea id="special_req" name="special_req" rows="4"></textarea>
+
+        <!-- Terms and Condition link -->
+        <label>
+          <input type="checkbox" name="terms" />I agree to the
+          <span id="terms_condition_popup" class="popup"
+            >terms and conditions</span
+          >
+        </label>
+
+        <!-- Error Message -->
+        <p id="error_message"></p>
+
+        <div class="center_button">
+          <!-- Submit Button -->
+          <button type="submit">Purchase Ticket</button>
+
+          <!-- Reset Button -->
+          <button type="reset">Reset Form</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- JavaScript - Terms & Condition PopUp -->
+    <script>
+      // Terms & Condition
+      const content = document.getElementById("content_bg"); // Constant Variable - gets content background
+      const open_button = document.getElementById("terms_condition_popup"); // Constant Variable - gets popup if clicked
+      const close_button = document.querySelector(".close"); // Constant Variable - getsclose button
+
+      // Display popup
+      open_button.addEventListener("click", () => {
+        content.style.display = "flex";
+      });
+
+      // Close when clicking X
+      close_button.addEventListener("click", () => {
+        content.style.display = "none";
+      });
+    </script>
+
+    <!-- JavaScript - Form Validation -->
+    <script>
+      // Get the form element
+      document
+        .getElementById("ticket_form") // Within the ticket form section
+        .addEventListener("submit", function (event) {
+          // Once submit button has been pressed
+          // Get form field values and stores them in a variable
+          var fullName = document.getElementById("full_name").value;
+          var email = document.getElementById("email").value;
+          var phoneNum = document.getElementById("phone_num").value;
+          var numTickets = document.getElementById("num_tickets").value;
+          var ticketType = document.getElementById("ticket_type").value;
+          var errorMsg = document.getElementById("error_message");
+
+          // Clear previous error and display nothing
+          errorMsg.style.display = "none";
+          errorMsg.textContent = "";
+
+          // Check if any required field is empty
+          if (!fullName || !email || !phoneNum || !numTickets || !ticketType) {
+            errorMsg.textContent = "Please fill in all required fields."; // Change error message
+            errorMsg.style.display = "block"; // Error message shown
+            event.preventDefault(); // Prevent form submission
+            return;
+          }
+
+          var digit = /^\d+$/; // variable storing digits only
+
+          // Validate phone number
+          // If phone number is a digit only
+          if (!digit.test(phoneNum)) {
+            errorMsg.textContent = "Invalid Input: Numbers are required."; // Change error message
+            errorMsg.style.display = "block"; // Error message box shown
+            event.preventDefault(); // Prevent form submission
+            return;
+          }
+
+          // Checks if phone number is 11 digits long
+          if (phoneNum.length !== 11) {
+            errorMsg.textContent =
+              "Invalid Input: Phone number must 11 digits long."; // Change error message
+            errorMsg.style.display = "block"; // Error message box shown
+            event.preventDefault(); // Prevent form submission
+            return;
+          }
+
+          // Checks if user has picked between 1-10 tickets
+          if (numTickets < 1 || numTickets > 10) {
+            errorMsg.textContent =
+              "Invalid Input: Tickets must be between 1 and 10."; // Change error message
+            errorMsg.style.display = "block"; // Error message box shown
+            event.preventDefault(); // Prevent form submission
+            return;
+          }
+
+          // Agree with the terms and conditions
+          if (!document.querySelector('input[name="terms"]').checked) {
+            errorMsg.textContent =
+              "You must agree to the terms and conditions."; // Change error message
+            errorMsg.style.display = "block"; // Error message box shown
+            event.preventDefault(); // Prevent form submission
+            return;
+          }
+
+          // If all validations pass, the form will be submitted
+          alert(
+            "Your ticket purchase was successful! A confirmation email has been sent."
+          );
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 Star Wave Festival. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
